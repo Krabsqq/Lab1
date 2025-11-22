@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1760162579 source:c:\users\krabs\source\labs\l1_3\main.c
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+	<windows.h>
+
